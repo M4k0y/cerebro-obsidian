@@ -13,3 +13,4 @@ tags: [taller, cerebro, aprendizajes]
 - 2026-12-01 — Safari — El convertidor de extensiones genera identificadores de paquete que pueden no coincidir. → Revisar `PRODUCT_BUNDLE_IDENTIFIER` antes de compilar.
 - 2026-12-01 — muro — Las búsquedas de GitHub incluyen repos dudosos. → Filtrar palabras de riesgo y recordar que no es una auditoría.
 - 2026-12-01 — enlaces-rotos — Algunos servidores rechazan HEAD (403/405). → Reintentar con GET antes de dar el enlace por roto.
+- 2026-12-01 Beats con IA: receta y límites del FL Studio MCP → [[Taller/Cerebro/Beats con IA]]
