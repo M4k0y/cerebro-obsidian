@@ -1,0 +1,12 @@
+---
+tags: [taller, cerebro, errores]
+---
+# Errores a no repetir
+[[Taller/Cerebro/00 Cerebro del Taller]]
+
+1. Dar por hecho que una herramienta funciona sin ejecutarla contra un caso real.
+2. Escribir un identificador (vídeo, repo, paquete) de memoria sin comprobarlo.
+3. Meter rutas o datos personales en algo que se va a publicar.
+4. Citar números de la API sin pedirlos de verdad (estrellas, límites).
+5. Ampliar el alcance a mitad de una herramienta: se anota en el backlog y se sigue.
+6. Prometer ingresos o resultados. Solo se describe lo que hace la herramienta.

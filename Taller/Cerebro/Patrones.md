@@ -1,0 +1,13 @@
+---
+tags: [taller, cerebro, patrones]
+---
+# Patrones reutilizables
+[[Taller/Cerebro/00 Cerebro del Taller]]
+
+- **Lógica pura + entrada/salida fina:** `src/` con funciones sin efectos; `bin/` solo lee argumentos e imprime. Se prueba la lógica sin red ni disco.
+- **Servidor local en el test:** para probar red, levantar un `http.createServer` en el propio test (puerto 0).
+- **Caché con caducidad:** guardar `{t, datos}` y reutilizar si `Date.now()-t < límite`.
+- **Datos de usuario con exportar/importar:** `localStorage` + botón JSON; evita perderlo todo.
+- **Comando para copiar, no para ejecutar:** una herramienta de navegador sugiere el comando; el usuario decide.
+- **Marcadores inyectables:** `/*VAULT*/…/*END*/` en un archivo para rellenarlo con un script sin tocar el resto.
+- **Comprobador antes de dar por bueno:** `check.sh` (sintaxis + render real) tras cada tanda de cambios.

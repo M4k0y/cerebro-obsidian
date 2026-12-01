@@ -1,0 +1,15 @@
+---
+tags: [taller, cerebro, aprendizajes]
+---
+# Aprendizajes
+[[Taller/Cerebro/00 Cerebro del Taller]] · Formato: `fecha — herramienta — lección — qué hacer distinto`
+
+- 2026-12-01 — extensión de GitHub — Chrome de marca ya ignora `--load-extension`: no se puede instalar por línea de comandos. → Probar la lógica con una página de prueba y dejar la instalación al usuario.
+- 2026-12-01 — extensión — En una consola, `"~/ruta"` entre comillas NO expande el `~`. → Generar comandos con `"$HOME/ruta"`.
+- 2026-12-01 — extensión y muro — La API pública de GitHub permite 60 consultas/hora. → Caché de 30-60 min y mensaje claro al agotarse.
+- 2026-12-01 — extensión — En CSS, una media query puesta antes de la regla base queda anulada. → Poner el modo oscuro al final.
+- 2026-12-01 — Dev Hub — El panel de pruebas no deja registrar service workers. → Comprobarlo en Chrome real con depuración remota.
+- 2026-12-01 — Dev Hub — Los vídeos de YouTube no se inventan. → Validar cada ID con oEmbed (devuelve título y autor).
+- 2026-12-01 — Safari — El convertidor de extensiones genera identificadores de paquete que pueden no coincidir. → Revisar `PRODUCT_BUNDLE_IDENTIFIER` antes de compilar.
+- 2026-12-01 — muro — Las búsquedas de GitHub incluyen repos dudosos. → Filtrar palabras de riesgo y recordar que no es una auditoría.
+- 2026-12-01 — enlaces-rotos — Algunos servidores rechazan HEAD (403/405). → Reintentar con GET antes de dar el enlace por roto.

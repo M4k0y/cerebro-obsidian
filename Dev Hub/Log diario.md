@@ -1,0 +1,20 @@
+---
+tags: [devhub, log]
+---
+# Log diario
+Volver a [[Dev Hub/00 Cerebro Dev]]
+
+Formato: `AAAA-MM-DD — qué hice — qué aprendí — siguiente paso`
+
+- 2026-12-01 — Creado el Dev Hub y la ruta de 12 semanas — empezar por JS básico — hacer el ejercicio del día.
+- 2026-12-01 — App Dev Hub con Muro de GitHub e Insignias; estudio guardado — siguiente: ejercicio del día.
+- 2026-12-01 — Extensión de GitHub (Chrome/Safari) y app v2 con importación; doc en claude.ai — siguiente: instalar la extensión y probar en repos reales.
+- 2026-12-01 — gh-resumen (CLI, 4 tests) y lectura de SKILL.md en la extensión; backlog de mejoras creado — siguiente: decidir si publicar gh-resumen.
+- 2026-12-01 — App v2: Cerebro (Obsidian), Asistente (Claude/ChatGPT), tarea diaria de 20 mejoras — siguiente: ver Novedades mañana.
+- 2026-12-01 — Publicado gh-resumen (público) y licencia MIT en aprendiendo-js — siguiente: README con captura y release v0.1.0.
+- 2026-12-01 — Dev Hub instalable en móvil (PWA) con QR; la tarea diaria publica a GitHub Pages; extensión instalada en Brave — siguiente: probar en el iPhone.
+- 2026-12-01 — Dev Hub como app de Mac anclada al Dock — siguiente: probar en el iPhone.
+- 2026-12-01 — Ruta rehecha: crear tu propia app con 10 módulos, tareas y quizzes (40 preguntas) + quiz del día — siguiente: elegir qué app construir (módulo 1).
+- 2026-12-01 — Taller creado (20 notas, web pública, enlaces-rotos publicado) y Proyectos con vídeo (26 vídeos) en Dev Hub — siguiente: elegir qué herramienta del backlog construye el Taller mañana.
+- 2026-12-01 Biblioteca (108 vídeos), estética terminal; repos separados + publicar.py cada hora
+- 2026-12-01 Instalado: skills de Anthropic, botón Instalar, gestor de descargas/instalaciones con log en directo, extensión 0.2.0. FL Studio revisado: firma Image-Line OK. Descargas de Dev Hub → EXT.
