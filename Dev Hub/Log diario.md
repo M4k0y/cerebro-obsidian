@@ -18,3 +18,4 @@ Formato: `AAAA-MM-DD — qué hice — qué aprendí — siguiente paso`
 - 2026-12-01 — Taller creado (20 notas, web pública, enlaces-rotos publicado) y Proyectos con vídeo (26 vídeos) en Dev Hub — siguiente: elegir qué herramienta del backlog construye el Taller mañana.
 - 2026-12-01 Biblioteca (108 vídeos), estética terminal; repos separados + publicar.py cada hora
 - 2026-12-01 Instalado: skills de Anthropic, botón Instalar, gestor de descargas/instalaciones con log en directo, extensión 0.2.0. FL Studio revisado: firma Image-Line OK. Descargas de Dev Hub → EXT.
+- 2026-12-01 — Ejercicio 3 creado en aprendiendo-js: tracklist con arrays y objetos (semana 1, 20-30 min, 4 TODO con comprobaciones) — siguiente: resolverlo con `node ejercicios/2026-12-01-tracklist-arrays.js` hasta ver 5 OK, sin mirar la solución.
