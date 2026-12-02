@@ -11,3 +11,4 @@ tags: [taller, cerebro, patrones]
 - **Comando para copiar, no para ejecutar:** una herramienta de navegador sugiere el comando; el usuario decide.
 - **Marcadores inyectables:** `/*VAULT*/…/*END*/` en un archivo para rellenarlo con un script sin tocar el resto.
 - **Comprobador antes de dar por bueno:** `check.sh` (sintaxis + render real) tras cada tanda de cambios.
+- **Generar solo lo que tiene evidencia:** si no hay dato, hueco `TODO`; nunca inventar. De fuentes sensibles (git config, scripts) copiar solo lo mínimo.

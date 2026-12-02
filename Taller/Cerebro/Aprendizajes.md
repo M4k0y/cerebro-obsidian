@@ -14,3 +14,5 @@ tags: [taller, cerebro, aprendizajes]
 - 2026-12-01 — muro — Las búsquedas de GitHub incluyen repos dudosos. → Filtrar palabras de riesgo y recordar que no es una auditoría.
 - 2026-12-01 — enlaces-rotos — Algunos servidores rechazan HEAD (403/405). → Reintentar con GET antes de dar el enlace por roto.
 - 2026-12-01 Beats con IA: receta y límites del FL Studio MCP → [[Taller/Cerebro/Beats con IA]]
+- 2026-12-02 — readme-rapido — Un repo propio ya publicado (enlaces-rotos) no tenía `repository` en package.json: sin leer el remoto de git no salía el comando `npx`. → No dar por hechos los metadatos; usar un segundo origen y probar con repos reales.
+- 2026-12-02 — readme-rapido — La URL del remoto en `.git/config` puede llevar un token incrustado. → Extraer solo `usuario/repo` y cubrirlo con una prueba con token falso.
