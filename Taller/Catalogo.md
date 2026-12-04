@@ -9,6 +9,7 @@ Volver a [[Taller/00 Taller (inicio)]]
 | [[Taller/Herramientas/gh-resumen]] | Resumen de un repo de GitHub en el terminal | Publicada, 4 tests | https://github.com/M4k0y/gh-resumen | MIT |
 | [[Taller/Herramientas/enlaces-rotos]] | Busca enlaces rotos en Markdown y HTML (apto para CI) | Publicada, 3 tests | https://github.com/M4k0y/enlaces-rotos | MIT |
 | [[Taller/Herramientas/readme-rapido]] | Borrador de README en español desde la carpeta y package.json | Publicada, 7 tests | https://github.com/M4k0y/readme-rapido | MIT |
+| [[Taller/Herramientas/licencia-check]] | Avisa de proyectos sin licencia, sin README o con licencia que no coincide (apto para CI) | Publicada, 7 tests | https://github.com/M4k0y/licencia-check | MIT |
 | [[Taller/Herramientas/Dev Hub (app)]] | Panel para aprender a programar creando tu propia app; instalable en móvil | Publicada | https://m4k0y.github.io/devhub/ | — |
 | [[Taller/Herramientas/Extension Dev Hub para GitHub]] | Analiza repos y copia comandos desde github.com | Hecha, uso local | `outputs/devhub-github-extension` | — |
 

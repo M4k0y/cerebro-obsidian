@@ -10,3 +10,4 @@ tags: [taller, cerebro, errores]
 4. Citar números de la API sin pedirlos de verdad (estrellas, límites).
 5. Ampliar el alcance a mitad de una herramienta: se anota en el backlog y se sigue.
 6. Prometer ingresos o resultados. Solo se describe lo que hace la herramienta.
+7. Patrones de nombre de archivo demasiado amplios (`nombre.*`): cazan archivos que no son lo que buscas. Extensiones concretas y una prueba con un nombre parecido.

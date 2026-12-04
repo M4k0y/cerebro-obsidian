@@ -12,3 +12,4 @@ tags: [taller, cerebro, patrones]
 - **Marcadores inyectables:** `/*VAULT*/…/*END*/` en un archivo para rellenarlo con un script sin tocar el resto.
 - **Comprobador antes de dar por bueno:** `check.sh` (sintaxis + render real) tras cada tanda de cambios.
 - **Generar solo lo que tiene evidencia:** si no hay dato, hueco `TODO`; nunca inventar. De fuentes sensibles (git config, scripts) copiar solo lo mínimo.
+- **Corpus real gratis:** para probar un analizador de proyectos, ejecutarlo contra `$(npm root -g)/npm/node_modules` (cientos de paquetes reales) y revisar solo los casos raros con `--json` + filtro.
