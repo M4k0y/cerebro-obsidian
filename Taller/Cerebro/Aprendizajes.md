@@ -20,3 +20,10 @@ tags: [taller, cerebro, aprendizajes]
 - 2026-12-04 — licencia-check — Con datos inventados todo pasaba; contra 148 paquetes reales de npm aparecieron el campo antiguo `licenses: [{type}]`, nombres informales («Apache 2.0») y licencias no previstas (BlueOak, Artistic). → Probar los analizadores contra un corpus real grande antes de publicar; `$(npm root -g)` sirve y es gratis.
 - 2026-12-05 — comparador-skills — La columna estrella («permisos que piden») resultó casi vacía en la realidad: en 3 repos populares solo 1 de 80 skills leídas declara `allowed-tools`. Lo útil era avisar de lo que NO se declara, no listar lo declarado. → Mirar datos reales antes de diseñar la salida, y tratar «campo ausente» como información.
 - 2026-12-05 — comparador-skills — El recuento de SKILL.md con un filtro ingenuo (`endswith`) contaba `docs/CODE_REVIEW_SKILL.md` y 67 copias en `.gemini/`. → Coincidencia exacta del nombre de archivo y decidir explícitamente qué carpetas ocultas cuentan (lo mismo que el error nº 7).
+
+## Resumen 2026-12-05
+- **Aprendido:** los datos reales cambian el diseño (licencia-check con 148 paquetes, comparador-skills con 80 skills); pasa a [[Taller/Cerebro/Patrones]] y al [[Taller/Proceso/Checklist de calidad]] junto con «el campo ausente es información».
+- **Repetido:** patrones de nombre de archivo demasiado amplios dos días seguidos (error nº 7); ahora hay una casilla con prueba «casi igual» y carpetas ocultas decididas.
+- **Descartado:** nada aún; ninguna idea lleva más de 3 semanas. issue-plantillas baja al último puesto porque ningún repo recibe issues.
+- **Datos insuficientes:** 0 issues, 0 estrellas y 0 visitas en todas las herramientas; los clones son pruebas propias y bots. No hay uso real que medir todavía.
+- **Semana que viene:** plantilla-landing (nº 1), action-enlaces (rápida), arreglar `repository` en enlaces-rotos y decidir licencias con Álvaro.

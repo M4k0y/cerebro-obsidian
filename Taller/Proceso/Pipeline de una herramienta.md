@@ -5,7 +5,7 @@ tags: [taller, proceso]
 [[Taller/00 Taller (inicio)]] · Calidad: [[Taller/Proceso/Checklist de calidad]] · Plantilla: [[Taller/Proceso/Plantilla de herramienta]]
 
 1. **Idea** → entra en [[Taller/Backlog]] con usuario, problema en una frase y versión de un día.
-2. **Especificación** (10 líneas): entradas, salidas, errores posibles, qué NO hace.
+2. **Especificación** (10 líneas): entradas, salidas, errores posibles, qué NO hace. Antes de fijar las salidas, mirar 3+ casos reales (añadido 2026-12-05).
 3. **Construcción** en `outputs/taller/<nombre>/`: sin dependencias si es posible; funciones puras separadas de la entrada/salida para poder probarlas.
 4. **Pruebas** con `node --test` (o equivalente): caso normal, caso límite, caso de error.
 5. **Prueba real**: ejecutarla contra algo de verdad (un repo, un archivo), no solo contra datos inventados.

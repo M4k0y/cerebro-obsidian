@@ -13,4 +13,6 @@ tags: [taller, cerebro, patrones]
 - **Comprobador antes de dar por bueno:** `check.sh` (sintaxis + render real) tras cada tanda de cambios.
 - **Generar solo lo que tiene evidencia:** si no hay dato, hueco `TODO`; nunca inventar. De fuentes sensibles (git config, scripts) copiar solo lo mínimo.
 - **Corpus real gratis:** para probar un analizador de proyectos, ejecutarlo contra `$(npm root -g)/npm/node_modules` (cientos de paquetes reales) y revisar solo los casos raros con `--json` + filtro.
+- **Mirar datos reales antes de fijar la salida** (añadido 2026-12-05): leer 3+ casos reales y solo entonces decidir columnas y avisos. Ej.: en comparador-skills la columna «permisos» salía casi vacía (1 de 80 skills declara `allowed-tools`); en licencia-check aparecieron formatos antiguos de package.json que los datos inventados no tenían.
+- **El campo ausente es información** (añadido 2026-12-05): avisar de lo que falta en vez de listar solo lo que hay. Ej.: «skills sin `allowed-tools`»; package.json sin `repository` → se busca un segundo origen (remoto de git) en readme-rapido.
 - **Ahorrar cuota de API:** pedir metadatos a la API (2 consultas por repo: repo + árbol recursivo) y los archivos a `raw.githubusercontent.com`, que no gasta consultas. Tope de archivos leídos y aviso «leídas N de M».
