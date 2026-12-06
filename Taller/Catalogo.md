@@ -11,6 +11,7 @@ Volver a [[Taller/00 Taller (inicio)]]
 | [[Taller/Herramientas/readme-rapido]] | Borrador de README en español desde la carpeta y package.json | Publicada, 7 tests | https://github.com/M4k0y/readme-rapido | MIT |
 | [[Taller/Herramientas/licencia-check]] | Avisa de proyectos sin licencia, sin README o con licencia que no coincide (apto para CI) | Publicada, 7 tests | https://github.com/M4k0y/licencia-check | MIT |
 | [[Taller/Herramientas/comparador-skills]] | Compara 2-4 repos de skills: licencia, actividad, `allowed-tools` y scripts | Publicada, 7 tests | https://github.com/M4k0y/comparador-skills | MIT |
+| [[Taller/Herramientas/plantilla-landing]] | Landing de un negocio local (un index.html accesible, sin JS) desde un negocio.json | Publicada, 9 tests | https://github.com/M4k0y/plantilla-landing | MIT |
 | [[Taller/Herramientas/Dev Hub (app)]] | Panel para aprender a programar creando tu propia app; instalable en móvil | Publicada | https://m4k0y.github.io/devhub/ | — |
 | [[Taller/Herramientas/Extension Dev Hub para GitHub]] | Analiza repos y copia comandos desde github.com | Hecha, uso local | `outputs/devhub-github-extension` | — |
 
