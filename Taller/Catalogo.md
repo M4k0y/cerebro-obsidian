@@ -7,7 +7,7 @@ Volver a [[Taller/00 Taller (inicio)]]
 | Herramienta | Qué hace | Estado | Enlace | Licencia |
 |---|---|---|---|---|
 | [[Taller/Herramientas/gh-resumen]] | Resumen de un repo de GitHub en el terminal | Publicada, 4 tests | https://github.com/M4k0y/gh-resumen | MIT |
-| [[Taller/Herramientas/enlaces-rotos]] | Busca enlaces rotos en Markdown y HTML (apto para CI) | Publicada, 3 tests | https://github.com/M4k0y/enlaces-rotos | MIT |
+| [[Taller/Herramientas/enlaces-rotos]] | Busca enlaces rotos en Markdown y HTML; CLI y GitHub Action (`uses: M4k0y/enlaces-rotos@v1`) | Publicada v0.2.0, 8 tests + CI | https://github.com/M4k0y/enlaces-rotos | MIT |
 | [[Taller/Herramientas/readme-rapido]] | Borrador de README en español desde la carpeta y package.json | Publicada, 7 tests | https://github.com/M4k0y/readme-rapido | MIT |
 | [[Taller/Herramientas/licencia-check]] | Avisa de proyectos sin licencia, sin README o con licencia que no coincide (apto para CI) | Publicada, 7 tests | https://github.com/M4k0y/licencia-check | MIT |
 | [[Taller/Herramientas/comparador-skills]] | Compara 2-4 repos de skills: licencia, actividad, `allowed-tools` y scripts | Publicada, 7 tests | https://github.com/M4k0y/comparador-skills | MIT |
