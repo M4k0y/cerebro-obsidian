@@ -20,3 +20,5 @@ tags: [taller, cerebro, patrones]
 - **No pisar lo ajeno:** un generador marca su salida (`<meta name="generator">`) y se niega a sobrescribir un archivo sin esa marca salvo con `--forzar`.
 - **Autoprueba de un GitHub Action** (añadido 2026-12-07): `.github/workflows/` del propio repo con `uses: ./` sobre una carpeta que debe pasar, otra que debe fallar (`continue-on-error` + `test "${{ steps.X.outcome }}" = failure`) y un job con la etiqueta publicada. Entradas del Action a variables `env:`, nunca `${{ inputs.x }}` dentro de `run:` (inyección de shell).
 - **Errores de red legibles:** traducir `e.cause.code` a una frase («el dominio no existe») y conservar el código si no está en la tabla.
+- **Índice por nombre para resolver enlaces** (añadido 2026-12-08): `Map(nombreFinal → rutas)` y luego comparar ruta exacta o sufijo `/destino`; evita recorrer todas las notas por cada enlace (vault-resumen: 62.000 enlaces × 6.500 notas en ~3,7 s).
+- **Corpus de vaults gratis:** `git clone --depth 1` de `obsidianmd/obsidian-help` (miles de notas, todos los tipos de enlace, varios idiomas) y `kepano/kepano-obsidian` (enlaces en frontmatter, `.base`).
